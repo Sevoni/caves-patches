@@ -18,15 +18,11 @@ https://github.com/Sevoni/caves-patches
 ## Patches
 
 <!-- PATCHES_START -->
-| Patch | What it does |
-|---|---|
-| **Remove ads** | Appodeal banners and interstitials never appear. |
-| **Unlock all characters** | Every armor type (character) is available, all 47 of them. |
-| **Unlock all crafting recipes** | The workbench lists and accepts every recipe. |
-| **Unlock all shop items** | Both shelter shops (Оружейная and Торговый автомат) lose their "find a blueprint" padlocks. |
-| **Unlimited shop stock** | Shop rows never run out of units. |
-| **Infinite resources** | The storage always reports at least 1000 of every material, and recipes consume nothing. |
-| **Free purchases (gold and emeralds)** | Gold and emeralds are never deducted and always read +1000, so a fresh save shows 1000 of each. |
+> **[v1.0.0](https://github.com/Sevoni/caves-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Caves (Roguelike)**](PATCHES.md#caves-roguelike-thirtysixdevunderworld) | 7 | `0.95.3.93` | [`thirty.six.dev.underworld`](https://play.google.com/store/apps/details?id=thirty.six.dev.underworld) |
 <!-- PATCHES_END -->
 
 ## Supported versions
