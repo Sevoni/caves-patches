@@ -5,14 +5,14 @@ Patches for **Caves (Roguelike)** (`thirty.six.dev.underworld`), built for
 
 ## Add to Morphe Manager
 
-<a href="https://morphe.software/add-source?github=USERNAME/caves-patches">
+<a href="https://morphe.software/add-source?github=Sevoni/caves-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
 Or paste the repository URL as a patch source:
 
 ```
-https://github.com/USERNAME/caves-patches
+https://github.com/Sevoni/caves-patches
 ```
 
 ## Patches

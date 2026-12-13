@@ -16,9 +16,9 @@ patches {
     about {
         name = "Caves patches"
         description = "Morphe patches for Caves (Roguelike)"
-        source = "https://github.com/USERNAME/caves-patches"
-        author = "USERNAME"
-        contact = "https://github.com/USERNAME/caves-patches/issues"
+        source = "https://github.com/Sevoni/caves-patches"
+        author = "Sevoni"
+        contact = "https://github.com/Sevoni/caves-patches/issues"
         website = "na"
         license = "GPLv3"
     }
