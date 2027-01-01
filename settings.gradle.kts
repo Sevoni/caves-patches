@@ -8,7 +8,7 @@ pluginManagement {
 }
 
 plugins {
-    id("software.morphe.patches") version "2.3.0"
+    id("software.morphe.patches") version "2.3.1"
 }
 
 // No extension module: every patch here is a pure dex edit, so there is no Java/Kotlin code to
